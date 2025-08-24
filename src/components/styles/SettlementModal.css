@@ -1,0 +1,46 @@
+/* Modal width & responsiveness */
+.settlement-modal .modal-content {
+  border-radius: 12px;
+  border: none;
+  padding: 1rem;
+  max-width: 600px;
+  width: 95%;
+}
+
+/* Info Box */
+.info-box {
+  background: #f1faf5;
+  border: 1px solid #d6f0e2;
+}
+
+/* Button Styling */
+.settle-btn {
+  background-color: #2c9967;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+}
+.settle-btn:hover {
+  background-color: #248054;
+}
+
+/* Text Styling */
+.text-muted {
+  font-size: 0.9rem;
+}
+
+@media (max-width: 576px) {
+  .settlement-modal .modal-content {
+    padding: 0.8rem;
+  }
+  .settlement-modal h5 {
+    font-size: 1rem;
+  }
+  .settlement-modal .fw-bold {
+    font-size: 1rem;
+  }
+  .settle-btn {
+    width: 100%;
+    font-size: 12px;
+  }
+}

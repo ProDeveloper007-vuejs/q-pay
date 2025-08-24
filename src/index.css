@@ -1,0 +1,19 @@
+/* Minimal project styles. Bootstrap provides the base UI. */
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+body {
+  margin: 0;
+  background: #f8f9fa;
+  color: #212529;
+}
+
+.app-container {
+  min-height: 100vh;
+}
+
+/* Header fixed dimensions per Figma */
+.site-header {
+  max-width: 1440px;
+  height: 88px;
+}

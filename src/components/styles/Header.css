@@ -1,0 +1,219 @@
+/* Ensure header is always visible and toggle is on top in mobile */
+@media (max-width: 767px) {
+  .header {
+    position: relative;
+    z-index: 100;
+    min-height: 56px;
+    height: 56px !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  }
+  .header-inner {
+    min-height: 56px;
+    height: 56px !important;
+    padding: 0 8px !important;
+  }
+  .custom-mobile-toggle {
+    display: flex !important;
+    position: relative;
+    z-index: 200;
+    background: none;
+    border: none;
+    box-shadow: none;
+    margin-left: 8px;
+  }
+  .header-logo-img {
+    max-width: 32px;
+    max-height: 32px;
+  }
+}
+.custom-mobile-toggle {
+  display: flex !important;
+}
+@media (min-width: 908px) {
+  .custom-mobile-toggle {
+    display: none !important;
+  }
+}
+.header-logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.rotate {
+  transform: rotate(180deg);
+  transition: transform 0.2s;
+}
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+.header-profile-img-parent {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.header-profile-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #E5E7EB;
+}
+.header-profile-arrow-parent {
+  width: 11px;
+  height: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 4px;
+}
+.header-profile-arrow {
+  width: 100%;
+  height: 100%;
+}
+.header-profile-dropdown {
+  list-style: none;
+  margin: 0 0 0 16px;
+  padding: 0;
+  background: #fff;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  position: absolute;
+  right: 0;
+  top: 56px;
+  min-width: 140px;
+  z-index: 10;
+  display: block;
+}
+.header-profile-dropdown-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  font-size: 14px;
+  color: #252525;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.header-profile-dropdown-item:hover {
+  background: #F3F3F3;
+}
+.header-profile-dropdown-value {
+  color: #8AFB00;
+  font-weight: 600;
+  font-size: 13px;
+}
+/* Header styles for pixel-perfect alignment */
+.header {
+  width: 100%;
+  max-width: 1440px;
+  height: 88px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  margin: 0 auto;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.05);
+  border-bottom: 1px solid #F3F3F3;
+  font-family: 'Inter', sans-serif;
+}
+
+.header-logo {
+  width: 77px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.header-title {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-style: italic;
+  font-size: 14.4px;
+  line-height: 100%;
+  letter-spacing: -0.02em;
+  color: #252525;
+}
+.header-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.header-profile-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #E5E7EB;
+}
+.header-profile-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.header-profile-hello {
+  font-size: 12px;
+  color: #6B7280;
+  font-weight: 400;
+}
+.header-profile-name {
+  font-size: 14px;
+  color: #252525;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .header {
+    height: 56px;
+    padding: 0 8px;
+    min-height: 56px;
+  }
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+    height: 56px;
+    padding: 0 4px;
+  }
+  .header-inner {
+    justify-content: space-between;
+  }
+ 
+  .header-logo {
+    width: 63px;
+    height: 32px;
+    min-width: 32px;
+    min-height: 32px;
+  }
+  .header-title {
+    font-size: 12px;
+  }
+  .header-profile-img-parent {
+    width: 32px;
+    height: 32px;
+  }
+  .header-profile-img {
+    width: 100%;
+    height: 100%;
+  }
+  .header-profile-arrow-parent {
+    width: 4px;
+    height: 5px;
+    margin-left: 2px;
+  }
+  .header-profile-arrow {
+    width: 100%;
+    height: 100%;
+  }
+  .header-profile-dropdown {
+    top: 44px;
+    min-width: 120px;
+  }
+}
