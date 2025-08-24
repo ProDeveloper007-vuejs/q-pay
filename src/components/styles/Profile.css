@@ -1,0 +1,126 @@
+/* Wrapper ensures spacing inside sidebar layout */
+.profile-wrapper {
+  padding: 1rem;
+  font-family: 'Poppins', sans-serif;
+  color: #0000;
+  background-color: #fff; /* matches dark background in your design */
+}
+
+/* ================= BANNER ================= */
+.banner-wrapper {
+  background: linear-gradient(90deg, #37b67e, #2c9967);
+  border-radius: 12px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  padding: 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.banner-text {
+  margin-left: 1rem;
+}
+.banner-text h3 {
+  font-weight: 600;
+  font-size: 1.3rem;
+}
+.banner-text p {
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+.banner-btn {
+  background-color: #fff;
+  color: #2c9967;
+  border: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+
+/* ================= PROFILE CARDS ================= */
+.profile-card {
+  padding: 1rem;
+  border-radius: 12px;
+  border: none;
+  background-color: #eef8f2;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+.profile-card:hover {
+  transform: translateY(-4px);
+  transition: all 0.2s ease;
+}
+.profile-icon {
+  font-size: 2rem;
+  color: #2c9967;
+}
+.profile-card h5 {
+  font-weight: 600;
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
+.profile-card p {
+  font-size: 0.8rem;
+  color: #6c757d;
+  margin: 0;
+}
+
+/* ================= SECTION TITLES ================= */
+.section-title {
+  font-weight: 600;
+  font-size: 0.8rem;
+  margin-bottom: 0.75rem;
+  letter-spacing: 1px;
+  color: #bbb;
+  text-transform: uppercase;
+}
+
+/* ================= MINI CARDS ================= */
+.mini-card {
+  width: 90px;
+  height: 90px;
+  background-color: #fff;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 4px 18px rgba(0, 0, 0, 0.25); /* stronger like in design */
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.mini-card:hover {
+  transform: translateY(-3px);
+}
+.mini-icon {
+  font-size: 1.8rem;
+  color: #2c9967;
+}
+.mini-card p {
+  margin-top: 0.3rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #333;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .banner-wrapper {
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
+  .banner-text {
+    margin-left: 0;
+    margin-top: 1rem;
+  }
+  .mini-card {
+    width: 80px;
+    height: 80px;
+  }
+  .mini-card p {
+    font-size: 0.7rem;
+  }
+}
